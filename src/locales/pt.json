@@ -1,0 +1,47 @@
+{
+    "login": {
+        "title": "Bem-vindo ao Lista Tarefas Plus",
+        "emailPlaceholder": "E-mail",
+        "passwordPlaceholder": "Senha",
+        "loginButton": "Entrar",
+        "registerLink": "Não tem uma conta? Cadastre-se",
+        "forgotPassword": "Esqueceu a senha?"
+    },
+    "register": {
+        "title": "Crie sua conta",
+        "emailPlaceholder": "E-mail",
+        "passwordPlaceholder": "Senha",
+        "confirmPasswordPlaceholder": "Confirme a Senha",
+        "registerButton": "Cadastrar",
+        "backToLogin": "Já tem uma conta? Faça o login"
+    },
+    "home": {
+        "welcome": "Bem-vindo",
+        "tasksTitle": "Suas Tarefas",
+        "addTaskPlaceholder": "Digite o título da nova tarefa...",
+        "addButton": "Adicionar Tarefa",
+        "quoteLoading": "Carregando citação...",
+        "quoteError": "Não foi possível carregar a citação.",
+        "noTasks": "Nenhuma tarefa ainda. Adicione uma!"
+    },
+    "common": {
+        "logout": "Sair",
+        "deleteAccount": "Excluir Conta",
+        "confirmDelete": "Você tem certeza que deseja excluir sua conta? Esta ação não pode ser desfeita.",
+        "cancel": "Cancelar",
+        "delete": "Excluir",
+        "language": "Idioma",
+        "theme": "Tema"
+    },
+    "tabs": {
+        "home": "Início"
+    },
+    "modal": {
+        "addTaskTitle": "Adicionar Nova Tarefa",
+        "editTaskTitle": "Editar Tarefa",
+        "placeholder": "Título da tarefa",
+        "dateButton": "Selecionar Data e Hora",
+        "cancel": "Cancelar",
+        "save": "Salvar"
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "login": {
+        "title": "Welcome to Task List Plus",
+        "emailPlaceholder": "E-mail",
+        "passwordPlaceholder": "Password",
+        "loginButton": "Login",
+        "registerLink": "Don't have an account? Sign up",
+        "forgotPassword": "Forgot password?"
+    },
+    "register": {
+        "title": "Create your account",
+        "emailPlaceholder": "E-mail",
+        "passwordPlaceholder": "Password",
+        "confirmPasswordPlaceholder": "Confirm Password",
+        "registerButton": "Sign up",
+        "backToLogin": "Already have an account? Login"
+    },
+    "home": {
+        "welcome": "Welcome",
+        "tasksTitle": "Your Tasks",
+        "addTaskPlaceholder": "Enter a new task title...",
+        "addButton": "Add Task",
+        "quoteLoading": "Loading quote...",
+        "quoteError": "Could not load quote.",
+        "noTasks": "No tasks yet. Add one!"
+    },
+    "common": {
+        "logout": "Logout",
+        "deleteAccount": "Delete Account",
+        "confirmDelete": "Are you sure you want to delete your account? This action cannot be undone.",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "language": "Language",
+        "theme": "Theme"
+    },
+    "tabs": {
+        "home": "Home"
+    },
+    "modal": {
+        "addTaskTitle": "Add New Task",
+        "editTaskTitle": "Edit Task",
+        "placeholder": "Task title",
+        "dateButton": "Select Date and Time",
+        "cancel": "Cancel",
+        "save": "Save"
+    }
+}
